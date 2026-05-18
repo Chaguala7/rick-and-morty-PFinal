@@ -18,6 +18,7 @@ export default function Navbar({ onSearch, onFilterChange }) {
     { value: "mythological", label: "Mitológico" },
     { value: "unknown", label: "Desconocido" },
   ];
+  // holaaaa
 
   return (
     <nav className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-3 bg-black/40 backdrop-blur-md border-b border-lime-500/20 box-border">
