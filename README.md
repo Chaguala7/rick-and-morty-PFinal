@@ -1,17 +1,17 @@
-# 🚀 Rick and Morty Web App - Frontend SPA
+# Rick and Morty Web App - Frontend SPA
 
 Single Page Application (SPA) responsiva y moderna construida en **React** con **Vite** y **Tailwind CSS**. La aplicación consume la API pública de Rick and Morty, permitiendo listar, buscar, filtrar por especie, ver el detalle de los personajes y navegar dinámicamente mediante rutas virtuales.
 
 ---
 
-## 🔗 Enlace del Proyecto en Producción
+## Enlace del Proyecto en Producción
 
 Acede a la aplicación web desplegada en vivo a través del siguiente enlace:
 👉 **[https://rickandmortyweb.duckdns.org/](https://rickandmortyweb.duckdns.org/)**
 
 ---
 
-## 🛠️ Stack Tecnológico y Dependencias
+## Stack Tecnológico y Dependencias
 
 - **Framework Core:** React JS (v18+)
 - **Herramienta de Construcción:** React
@@ -21,7 +21,7 @@ Acede a la aplicación web desplegada en vivo a través del siguiente enlace:
 
 ---
 
-## 📂 Arquitectura y Estructura del Proyecto
+## Arquitectura y Estructura del Proyecto
 
 Basado en buenas prácticas de componentización, la carpeta `./src` está organizada de la siguiente manera:
 
@@ -33,7 +33,7 @@ src/
 │   │   └── CharacterCard.jsx# Tarjeta individual con la data obligatoria del personaje
 │   └── NavBar/
 │       ├── FilterSelect.jsx # Componente selector de filtro por especie
-│       ├── NavBar.jsx       # Barra de navegación global responsiva
+│       ├── NavBar.jsx       # Barra de navegación global responsiva (donde esta los filtros de busqueda)
 │       └── SearchInput.jsx  # Input dinámico para búsquedas por nombre
 ├── pages/                   # Vistas principales vinculadas al Router
 │   ├── CharacterDetail.jsx  # Vista detallada de un personaje individual
@@ -45,7 +45,7 @@ src/
 
 ---
 
-## 📋 Funcionalidades Implementadas (Cumplimiento de Requerimientos)
+## Funcionalidades Implementadas (Cumplimiento de Requerimientos)
 
 ### Requerimientos Funcionales y No Funcionales Obligatorios:
 
@@ -57,9 +57,9 @@ src/
 
 ### Requerimientos Opcionales e Infraestructura (Puntos Extra):
 
-- 🔢 **Paginación Interactiva:** Controladores de avance/retroceso y salto numérico directo por input con validación de límites de páginas máximas.
-- 🔍 **Buscador por Nombre:** Filtro predictivo por texto que actualiza el estado del Grid en tiempo real de forma combinada con la especie.
-- 🎯 **Detalle Individual:** Vista extendida (`/character/:id`) para profundizar en la información del personaje seleccionado.
+- **Paginación Interactiva:** Controladores de avance/retroceso y salto numérico directo por input con validación de límites de páginas máximas.
+- **Buscador por Nombre:** Filtro predictivo por texto que actualiza el estado del Grid en tiempo real de forma combinada con la especie.
+- **Detalle Individual:** Vista extendida (`/character/:id`) para profundizar en la información del personaje seleccionado.
 
 ---
 
@@ -76,14 +76,14 @@ Para la puesta en producción no se utilizaron plataformas automatizadas tradici
 
 ---
 
-## 🚀 Instalación Local y Desarrollo
+## Instalación Local y Desarrollo
 
 Si deseas ejecutar este proyecto de forma local, sigue estos pasos:
 
 1. **Clonar el repositorio:**
 
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Chaguala7/rick-and-morty-PFinal.git
    cd EntregableFinal
    ```
 
