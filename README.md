@@ -2,7 +2,12 @@
 
 Single Page Application (SPA) responsiva y moderna construida en **React** con **Vite** y **Tailwind CSS**. La aplicación consume la API pública de Rick and Morty, permitiendo listar, buscar, filtrar por especie, ver el detalle de los personajes y navegar dinámicamente mediante rutas virtuales.
 
-Este proyecto ha sido desplegado en producción utilizando infraestructura en la nube propia (**AWS EC2**).
+---
+
+## 🔗 Enlace del Proyecto en Producción
+
+Acede a la aplicación web desplegada en vivo a través del siguiente enlace:
+👉 **[https://rickandmortyweb.duckdns.org/](https://rickandmortyweb.duckdns.org/)**
 
 ---
 
